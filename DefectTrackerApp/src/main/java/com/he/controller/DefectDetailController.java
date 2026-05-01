@@ -52,7 +52,7 @@ public class DefectDetailController {
 		defectDetailService.getDefectDetailsByDefectId(defectId);
 	}
 	
-	@GetMapping("/checkStatus")
+	@GetMapping("/serviceStatus")
 	public String checkStatus() {
 		return "Defect Details service is running !! ";
 	
